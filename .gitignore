@@ -1,0 +1,10 @@
+/.clj-kondo/.cache
+/.cpcache
+/.lsp
+/.calva
+.DS_Store
+*.pdf
+.nrepl-port
+/.cpcache
+/.venv
+.env
